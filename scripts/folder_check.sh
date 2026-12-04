@@ -1,5 +1,5 @@
 #!/bin/bash
-# Author: YOUR NAME
+# Author:Andrew
 # Purpose: Check whether important folders exist
 for folder in /etc /tmp /var/log /home /nothere
 do
